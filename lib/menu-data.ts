@@ -89,7 +89,7 @@ export const menu: MenuCategory[] = [
       },
       {
         name: "Box Jackpot",
-        desc: "15 skrzydełek, 5 polędwiczek, 4x frytki, 4x krążki cebulowe, 2 sosy do wyboru",
+        desc: "15 skrzydełek, 5 polędwiczek, 4x frytki, 4x krążki cebulowe, 4x paluszki mozzarella, 2 sosy do wyboru",
         price: "99,99",
         badge: "Na imprezę",
       },
