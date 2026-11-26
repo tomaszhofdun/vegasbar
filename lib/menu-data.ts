@@ -78,7 +78,7 @@ export const menu: MenuCategory[] = [
     subtitle: "Extra chrupiący",
     items: [
       { name: "5 skrzydełek + 2 stripsy + sos", price: "24,99", badge: "Nowość" },
-      { name: "Box Skrzydełka 10 szt.", desc: "1x frytki, sos do wyboru", price: "41,99" },
+      { name: "Box Skrzydełka 10 szt.", desc: "1x frytki, sos do wyboru", price: "34,99" },
       { name: "Box Skrzydełka 15 szt.", desc: "2x frytki, 2 sosy do wyboru", price: "59,99" },
       { name: "Box Stripsy 5 szt.", desc: "1x frytki, sos do wyboru", price: "41,99" },
       { name: "Box Stripsy 8 szt.", desc: "2x frytki, 2 sosy do wyboru", price: "59,99" },
