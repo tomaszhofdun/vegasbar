@@ -3,6 +3,8 @@ import { Anton, Work_Sans } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import Maintenance from "@/components/Maintenance";
+import { maintenanceMode } from "@/lib/site-config";
 
 const anton = Anton({
   weight: "400",
@@ -31,9 +33,15 @@ export default function RootLayout({
   return (
     <html lang="pl">
       <body className={`${anton.variable} ${work.variable} font-body`}>
-        <Navbar />
-        {children}
-        <Footer />
+        {maintenanceMode ? (
+          <Maintenance />
+        ) : (
+          <>
+            <Navbar />
+            {children}
+            <Footer />
+          </>
+        )}
       </body>
     </html>
   );
